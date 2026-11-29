@@ -1,0 +1,6 @@
+{
+  "name": "MPI Tata Cara Merawat Jenazah",
+  "description": "Multimedia Pembelajaran Interaktif (MPI) Tata Cara Merawat Jenazah sesuai syariat Islam: memandikan, mengafani, menyolatkan, dan evaluasi pemahaman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
